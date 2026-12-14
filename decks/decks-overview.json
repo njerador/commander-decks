@@ -11611,6 +11611,54 @@
         ]
       },
       {
+        "name": "Doubling Season",
+        "quantity": 1,
+        "card_id": "MxPnB",
+        "unique_card_id": "YxjxG",
+        "scryfall_id": "4ba8fabe-3af7-4f19-9508-5b5a6a608a3c",
+        "mana_cost": "{4}{G}",
+        "cmc": 5.0,
+        "type_line": "Enchantment",
+        "colors": [
+          "G"
+        ],
+        "color_identity": [
+          "G"
+        ]
+      },
+      {
+        "name": "Tireless Provisioner",
+        "quantity": 1,
+        "card_id": "PJDdR",
+        "unique_card_id": "kyAWo",
+        "scryfall_id": "6d2e2e8d-8382-4d98-9e25-2dff1b1d0ff8",
+        "mana_cost": "{2}{G}",
+        "cmc": 3.0,
+        "type_line": "Creature — Elf Scout",
+        "colors": [
+          "G"
+        ],
+        "color_identity": [
+          "G"
+        ]
+      },
+      {
+        "name": "Nissa, Resurgent Animist",
+        "quantity": 1,
+        "card_id": "n49vp",
+        "unique_card_id": "kaBmO",
+        "scryfall_id": "f3bfeb35-470e-4e18-b15b-66a4a20d51b7",
+        "mana_cost": "{2}{G}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Elf Scout",
+        "colors": [
+          "G"
+        ],
+        "color_identity": [
+          "G"
+        ]
+      },
+      {
         "name": "Command Tower",
         "quantity": 1,
         "card_id": "EJOmp",
@@ -11915,22 +11963,6 @@
         "mana_cost": "{G}",
         "cmc": 1.0,
         "type_line": "Creature — Elf Druid",
-        "colors": [
-          "G"
-        ],
-        "color_identity": [
-          "G"
-        ]
-      },
-      {
-        "name": "Doubling Season",
-        "quantity": 1,
-        "card_id": "MxPnB",
-        "unique_card_id": "YxjxG",
-        "scryfall_id": "4ba8fabe-3af7-4f19-9508-5b5a6a608a3c",
-        "mana_cost": "{4}{G}",
-        "cmc": 5.0,
-        "type_line": "Enchantment",
         "colors": [
           "G"
         ],
@@ -12488,22 +12520,6 @@
         ]
       },
       {
-        "name": "Tireless Provisioner",
-        "quantity": 1,
-        "card_id": "PJDdR",
-        "unique_card_id": "kyAWo",
-        "scryfall_id": "6d2e2e8d-8382-4d98-9e25-2dff1b1d0ff8",
-        "mana_cost": "{2}{G}",
-        "cmc": 3.0,
-        "type_line": "Creature — Elf Scout",
-        "colors": [
-          "G"
-        ],
-        "color_identity": [
-          "G"
-        ]
-      },
-      {
         "name": "Circle of Dreams Druid",
         "quantity": 1,
         "card_id": "L32MN",
@@ -12544,22 +12560,6 @@
         "mana_cost": "{X}{G}{G}",
         "cmc": 2.0,
         "type_line": "Sorcery",
-        "colors": [
-          "G"
-        ],
-        "color_identity": [
-          "G"
-        ]
-      },
-      {
-        "name": "Nissa, Resurgent Animist",
-        "quantity": 1,
-        "card_id": "n49vp",
-        "unique_card_id": "kaBmO",
-        "scryfall_id": "f3bfeb35-470e-4e18-b15b-66a4a20d51b7",
-        "mana_cost": "{2}{G}",
-        "cmc": 3.0,
-        "type_line": "Legendary Creature — Elf Scout",
         "colors": [
           "G"
         ],
